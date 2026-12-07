@@ -2,3 +2,4 @@
 
 My name is Shreeya Angol. I am pursuing B.Tech in Computer Science and Engineering at REVA University. This repository is created to practise Git and GitHub, maintain my learning progress, and showcase my technical skills and projects.
 Learning Python and Java.
+Interested in cybersecurity and web development.
